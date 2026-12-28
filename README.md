@@ -49,7 +49,8 @@ Visit: https://emsanjay-skillbridge11.netlify.app
 
 A 37-second cinematic introduction to SkillBridge, demonstrating our vision of bridging the gap between academic learning and industry requirements.
 
-[▶ Watch SkillBridge Promotional Video](screenshots/SkillBridge-Promo-v3.mp4)
+
+[▶ Watch the 37-second SkillBridge promotional video](screenshots/SkillBridge-Promo-v3.mp4)
 
 
 
