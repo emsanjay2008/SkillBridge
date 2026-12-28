@@ -58,6 +58,11 @@ GitHub: https://github.com/emsanjay2008
 
 ## 🌐 Live Demo
 [Try SkillBridge](https://emsanjay-skillbridge11.netlify.app)
+<div align="center">
+
+![SkillBridge Banner](screenshots/skillbridge-banner.png)
+
+</div>
 
 ---
 
