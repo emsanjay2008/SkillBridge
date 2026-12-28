@@ -1,7 +1,7 @@
 
 
 <div align="center">
-  <img src="screenshots/skillbridge-banner-.jpeg" width="100%" alt="SkillBridge Banner">
+  <img src="screenshots/Skillbridge-banner-.jpeg" width="100%" alt="SkillBridge Banner">
 </div>
 
 
