@@ -5,7 +5,6 @@
 </div>
 
 
-
 🚀 SkillBridge – AI-Powered Career Readiness Platform
 
 Turning your college syllabus into a roadmap to your first job.**
