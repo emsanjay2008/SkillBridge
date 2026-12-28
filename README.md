@@ -91,6 +91,7 @@ https://emsanjay-skillbridge11.netlify.app
 **E M SANJAY**
 
 - GitHub: [@emsanjay2008](https://github.com/emsanjay2008)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/emsanjay11/)
 
 ---
 
