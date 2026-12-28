@@ -1,8 +1,10 @@
+
+
 <div align="center">
-
-![SkillBridge Banner](screenshots/skillbridge-banner.png)
-
+  <img src="screenshots/skillbridge-banner-.jpeg" width="100%" alt="SkillBridge Banner">
 </div>
+
+
 
 🚀 SkillBridge – AI-Powered Career Readiness Platform
 
