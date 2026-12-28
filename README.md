@@ -45,6 +45,7 @@ College students across different academic branches who want to improve their ca
  🚀 Live Application
 
 Visit: https://emsanjay-skillbridge11.netlify.app
+
  🎬 SkillBridge – Promotional Video
 
 A 37-second cinematic introduction to SkillBridge, demonstrating our vision of bridging the gap between academic learning and industry requirements.
