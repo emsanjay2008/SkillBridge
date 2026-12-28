@@ -54,7 +54,7 @@ GitHub: https://github.com/emsanjay2008
 ## 📸 Project Preview
 
 ### Dashboard
-![SkillBridge Dashboard](screenshots/dashboard.png)
+![SkillBridge Dashboard](screenshots/Screenshot%202026-12-28%20182024.png)
 
 ## 🌐 Live Demo
 [Try SkillBridge](https://emsanjay-skillbridge11.netlify.app)
