@@ -1,4 +1,10 @@
- 🚀 SkillBridge – AI-Powered Career Readiness Platform
+<div align="center">
+
+![SkillBridge Banner](screenshots/skillbridge-banner.png)
+
+</div>
+
+🚀 SkillBridge – AI-Powered Career Readiness Platform
 
 Turning your college syllabus into a roadmap to your first job.**
 
@@ -58,11 +64,7 @@ GitHub: https://github.com/emsanjay2008
 
 ## 🌐 Live Demo
 [Try SkillBridge](https://emsanjay-skillbridge11.netlify.app)
-<div align="center">
 
-![SkillBridge Banner](screenshots/skillbridge-banner.png)
-
-</div>
 
 ---
 
