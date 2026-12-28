@@ -51,6 +51,13 @@ Visit: https://emsanjay-skillbridge11.netlify.app
 E M SANJAY
 
 GitHub: https://github.com/emsanjay2008
+## 📸 Project Preview
+
+### Dashboard
+![SkillBridge Dashboard](screenshots/dashboard.png)
+
+## 🌐 Live Demo
+[Try SkillBridge](https://emsanjay-skillbridge11.netlify.app)
 
 ---
 
