@@ -1,81 +1,106 @@
+ <div align="center">
 
+<img src="screenshots/Skillbridge-banner-.jpeg" width="100%" alt="SkillBridge Banner">
 
-<div align="center">
-  <img src="screenshots/Skillbridge-banner-.jpeg" width="100%" alt="SkillBridge Banner">
+# 🚀 SkillBridge
+
+### Bridge Your Skills. Build Your Future.
+
+**A Career Readiness Platform Connecting Academic Learning with Industry Requirements.**
+
+[🌐 Live Demo](https://emsanjay-skillbridge11.netlify.app) · [🎬 Promotional Video](screenshots/SkillBridge-Promo-v3.mp4) · [💻 GitHub Repository](https://github.com/emsanjay2008/SkillBridge)
+
 </div>
 
+---
 
-🚀 SkillBridge – AI-Powered Career Readiness Platform
-
-Turning your college syllabus into a roadmap to your first job.**
-
-🔗 Live Demo:https://emsanjay-skillbridge11.netlify.app
-
-📌 About the Project
+## 📌 About the Project
 
 SkillBridge is a career readiness platform designed to help college students understand the gap between their academic curriculum and industry requirements.
 
-It helps students connect what they learn in college with the practical skills required for their target careers.
+It connects what students learn in college with the practical skills expected in their target careers, providing structured skill analysis and personalized learning roadmaps.
 
-🎯 Problem Statement
+## 🎯 Problem Statement
 
 Many college students struggle to identify the difference between their academic knowledge and the skills expected by employers.
 
-SkillBridge aims to bridge this gap through structured skill analysis and personalized learning roadmaps.
- ✨ Key Features
+They often lack clarity about:
+- Which industry skills they need to develop.
+- What skills they are currently missing.
+- How to prepare for their target careers.
+- Which practical projects can strengthen their profiles.
 
-- AI Skill Gap Analyzer** – Compare academic knowledge with career skill requirements.
-- Learning Roadmap** – Generate structured learning paths.
-- Adaptive Learning** – Support continuous skill development.
-- Career Explorer** – Explore potential career pathways.
-- Project Recommendations** – Discover projects to strengthen practical skills.
-- Student Profile** – Manage career and learning information.
+**SkillBridge aims to bridge this gap through structured skill analysis and personalized learning guidance.**
 
- 🛠️ Technology Stack
+## ✨ Key Features
 
-- HTML5
-- CSS3
-- JavaScript
-- Netlify (Deployment)
+- **Skill Gap Analyzer** – Compare academic knowledge with career skill requirements.
+- **Learning Roadmap** – Generate structured learning paths.
+- **Adaptive Learning** – Support continuous skill development.
+- **Career Explorer** – Explore potential career pathways.
+- **Project Recommendations** – Discover projects to strengthen practical skills.
+- **Student Profile** – Manage career and learning information.
+- **Authentication** – Student registration, login and logout functionality.
 
-🌍 Target Audience
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Structure |
+| CSS3 | Styling and responsive interface |
+| JavaScript | Application logic and interactions |
+| Netlify | Deployment |
+| GitHub | Version control and project hosting |
+
+## 🎬 Project Promotional Video
+
+A 37-second cinematic introduction showcasing the vision behind SkillBridge.
+
+<div align="center">
+
+[▶ WATCH SKILLBRIDGE PROMOTIONAL VIDEO](screenshots/SkillBridge-Promo-v3.mp4)
+
+</div>
+
+## 📸 Project Preview
+
+### Dashboard
+
+![SkillBridge Dashboard](screenshots/Screenshot%202026-12-28%20182024.png)
+
+## 🌍 Target Audience
 
 College students across different academic branches who want to improve their career readiness and prepare for industry opportunities.
 
- 🚀 Live Application
+## 🌐 Live Application
 
-Visit: https://emsanjay-skillbridge11.netlify.app
+**Explore SkillBridge:**
 
- 🎬 SkillBridge – Promotional Video
+https://emsanjay-skillbridge11.netlify.app
 
-A 37-second cinematic introduction to SkillBridge, demonstrating our vision of bridging the gap between academic learning and industry requirements.
-
-
-[▶ Watch the 37-second SkillBridge promotional video](screenshots/SkillBridge-Promo-v3.mp4)
-
-
-
- 🔮 Future Scope
+## 🔮 Future Scope
 
 - Integration of real-time industry skill data.
 - Advanced AI-powered career recommendations.
 - Expanded learning resource integration.
 - Improved student progress analytics.
+- Enhanced career guidance and industry alignment.
 
- 👨‍💻 Project Developer
+## 👨‍💻 Project Developer
 
-E M SANJAY
+**E M SANJAY**
 
-GitHub: https://github.com/emsanjay2008
-## 📸 Project Preview
-
-### Dashboard
-![SkillBridge Dashboard](screenshots/Screenshot%202026-12-28%20182024.png)
-
-## 🌐 Live Demo
-[Try SkillBridge](https://emsanjay-skillbridge11.netlify.app)
-
+- GitHub: [@emsanjay2008](https://github.com/emsanjay2008)
 
 ---
 
-SkillBridge – Bridging the gap between education and employability.*
+<div align="center">
+
+### SkillBridge
+
+**Bridging the Gap Between Education and Employability.**
+
+*Learn. Build. Grow. Get Career Ready.*
+
+</div>
+
